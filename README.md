@@ -1,4 +1,4 @@
-![TechieRathore Banner](./github-banner.png)
+![TechieRathore Banner](./github-readme-banner.png)
 
 <div align="center">
 
