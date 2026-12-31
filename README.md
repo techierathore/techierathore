@@ -1,3 +1,9 @@
+<div align="center">
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1E50DC&center=true&vCenter=true&width=600&lines=Solutions+Architect+%7C+22%2B+Years+in+Software;AI-First+Architecture+%26+Agentic+Systems;Building+AI+Products+Solo)
+
+</div>
+
 # Hi, I'm S Ravi Kumar
 
 **Solutions Architect & Product Owner · 22+ years in software · C# Corner MVP · Greater Noida, India**
